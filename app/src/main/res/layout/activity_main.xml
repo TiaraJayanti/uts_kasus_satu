@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imgHeader"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/warungnusantara"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Warung Nusantara"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="4dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvSubJudul"
+        app:layout_constraintStart_toStartOf="@+id/imgHeader" />
+
+    <TextView
+        android:id="@+id/tvSubJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pesan menu favoritmu"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="@+id/imgHeader"
+        app:layout_constraintStart_toStartOf="@+id/imgHeader" />
+
+    <EditText
+        android:id="@+id/etNama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Pemesan"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/imgHeader" />
+
+    <TextView
+        android:id="@+id/txtTipe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TIPE PESANAN"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/etNama"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <RadioGroup
+        android:id="@+id/rgTipe"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/txtTipe">
+        <RadioButton android:id="@+id/rbDineIn" android:text="Dine In" />
+        <RadioButton android:id="@+id/rbTakeaway" android:text="Takeaway" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/txtOpsi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OPSI TAMBAHAN"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/rgTipe"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <CheckBox
+        android:id="@+id/cbPedas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ekstra Pedas (+Rp 2k)"
+        app:layout_constraintTop_toBottomOf="@id/txtOpsi"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <CheckBox
+        android:id="@+id/cbAlatMakan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Minta Alat Makan"
+        app:layout_constraintTop_toBottomOf="@id/cbPedas"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnPesan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PESAN SEKARANG"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/cbAlatMakan" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
